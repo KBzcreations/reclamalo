@@ -12,7 +12,7 @@
     },
     { "handle": "filesystem" },
     { "src": "/(aeropuerto|aerolinea)/([a-z-]+)/?", "dest": "/$1/$2.html" },
-    { "src": "/(aviso-legal|privacidad)/?", "dest": "/$1.html" },
+    { "src": "/(aviso-legal|privacidad|privacidad-apps)/?", "dest": "/$1.html" },
     { "src": "/(.*)", "status": 404, "dest": "/404.html" }
   ]
 }
